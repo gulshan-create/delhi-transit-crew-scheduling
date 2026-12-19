@@ -125,7 +125,7 @@ Add the exported MATLAB figures to `results/` and use the following images in th
 
 ### Crew utilization
 
-![Crew utilization](results/crew_utilization.png)
+[![Crew utilization](results/crew_utilization.png)](https://github.com/gulshan-create/delhi-transit-crew-scheduling/blob/main/crew_utilization.png.png)
 
 ### MATLAB final output
 
