@@ -121,7 +121,7 @@ Add the exported MATLAB figures to `results/` and use the following images in th
 
 ### Crew duty roster
 
-![Crew duty roster](results/duty_roster.png)
+[![Crew duty roster](results/duty_roster.png)](https://github.com/gulshan-create/delhi-transit-crew-scheduling/blob/main/duty_roster.png.png)
 
 ### Crew utilization
 
