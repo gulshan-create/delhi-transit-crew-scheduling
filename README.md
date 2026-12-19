@@ -117,7 +117,7 @@ Add the exported MATLAB figures to `results/` and use the following images in th
 
 ### Gantt-style crew schedule
 
-![Gantt-style crew schedule](results/gantt_chart.png)
+[![Gantt-style crew schedule](results/gantt_chart.png)](https://github.com/gulshan-create/delhi-transit-crew-scheduling/blob/main/gantt_chart.png.png)
 
 ### Crew duty roster
 
