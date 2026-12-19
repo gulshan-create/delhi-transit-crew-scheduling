@@ -129,7 +129,7 @@ Add the exported MATLAB figures to `results/` and use the following images in th
 
 ### MATLAB final output
 
-![MATLAB command-window output](results/command_window.png)
+[![MATLAB command-window output](results/command_window.png)](https://github.com/gulshan-create/delhi-transit-crew-scheduling/blob/main/command_window.png)
 
 ## 8. Assumptions and Limitations
 
