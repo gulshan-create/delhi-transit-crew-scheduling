@@ -44,43 +44,58 @@ The analysis uses scheduled timetable data, not live vehicle tracking data.
 
 ## 5. MILP Formulation
 
-### Decision variables
+## Decision Variables
 
 Let
 
-\[
+$$
 x_{ij} =
 \begin{cases}
-1, & \text{if crew }j\text{ is assigned to trip }i,\\
-0, & \text{otherwise,}
+1, & \text{if crew } j \text{ is assigned to trip } i,\\
+0, & \text{otherwise.}
 \end{cases}
-\]
+$$
 
 and
 
-\[
+$$
 z_j =
 \begin{cases}
-1, & \text{if crew }j\text{ is deployed,}\\
+1, & \text{if crew } j \text{ is deployed,}\\
 0, & \text{otherwise.}
 \end{cases}
-\]
+$$
 
-### Objective
+## Objective Function
 
 Minimize the number of deployed crews:
 
-\[
-\min \sum_{j=1}^{C} z_j
-\]
+$$
+\min Z = \sum_{j=1}^{C} z_j
+$$
 
-### Constraints
+## Constraints
 
-**Trip coverage:** Every selected trip is assigned exactly once.
+**1. Trip Coverage**
 
-\[
-\sum_{j=1}^{C}x_{ij}=1 \qquad \forall i
-\]
+$$
+\sum_{j=1}^{C} x_{ij}=1
+\qquad \forall i
+$$
+
+**2. Overlapping Trips**
+
+$$
+x_{ij}+x_{kj}\leq 1
+\qquad \forall j
+$$
+
+**3. Crew Activation**
+
+$$
+x_{ij}\leq z_j
+\qquad \forall i,j
+$$
 
 **Overlapping trips:** If trips \(i\) and \(k\) overlap, they cannot be assigned to the same crew.
 
