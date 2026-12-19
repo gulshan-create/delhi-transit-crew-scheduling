@@ -97,18 +97,6 @@ x_{ij}\leq z_j
 \qquad \forall i,j
 $$
 
-**Overlapping trips:** If trips \(i\) and \(k\) overlap, they cannot be assigned to the same crew.
-
-\[
-x_{ij}+x_{kj}\leq 1 \qquad \forall j
-\]
-
-**Crew activation:** A trip can be assigned to a crew only if that crew is deployed.
-
-\[
-x_{ij}\leq z_j \qquad \forall i,j
-\]
-
 The binary optimization model is implemented in MATLAB using `intlinprog`.
 
 ## 6. Results
